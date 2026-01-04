@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "linkedup",
+	"version": "${version}",
+	"name": "LinkedUp",
+	"description": "Duo survival mod with chains, revival mechanics, and team-based gameplay",
+	"authors": ["meek"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/linkedup/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.linkedup.LinkedUp"
+		],
+		"client": [
+			"com.linkedup.client.LinkedUpClient"
+		]
+	},
+	"mixins": [
+		"linkedup.mixins.json",
+		{
+			"config": "linkedup.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

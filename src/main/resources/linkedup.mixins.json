@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.linkedup.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ServerPlayerEntityMixin",
+		"PlayerHurtMixin",
+		"ServerPlayerTeleportTransitionMixin",
+		"PlayerListMixin",
+		"EnderDragonMixin",
+		"PlayerPoseMixin",
+		"PlayerRidingMixin",
+		"PlayerDimensionsMixin",
+		"PlaceholderSkeletonDeathMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

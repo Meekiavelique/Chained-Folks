@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.linkedup.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"GameRendererMixin",
+		"ClientInputMixin",
+		"KeyboardMixin",
+		"InGameHudMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
